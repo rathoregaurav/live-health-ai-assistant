@@ -1,0 +1,1 @@
+"""HealthAI Assistant — A production-grade AI system for healthcare information."""

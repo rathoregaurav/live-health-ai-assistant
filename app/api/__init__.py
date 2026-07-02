@@ -1,0 +1,1 @@
+"""API routes for the HealthAI Assistant (M2)."""

@@ -1,0 +1,1 @@
+"""Tool registry for the HealthAI Assistant (M8)."""
